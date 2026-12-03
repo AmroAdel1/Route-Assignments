@@ -1,7 +1,6 @@
 import { Geist_Mono, Exo } from "next/font/google"
 
 import "./globals.css"
-import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "../../lib/utils"
 import Navbar from "@/components/myComponents/Layout/Navbar/Navbar"
 import Footer from "@/components/myComponents/Layout/Footer/Footer"
