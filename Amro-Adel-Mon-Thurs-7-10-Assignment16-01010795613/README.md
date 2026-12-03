@@ -7,7 +7,7 @@ A modern, SEO-friendly e-commerce storefront built with **Next.js (App Router)**
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=fff)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=fff)
 
-[Live demo](#) · [Report a bug](#) · [Request a feature](#)
+[Live demo](https://fresh-cart-wom4-sigma.vercel.app/) · [Report a bug](#) · [Request a feature](#)
 
 <!-- Add a screenshot or GIF of the storefront here -->
 
