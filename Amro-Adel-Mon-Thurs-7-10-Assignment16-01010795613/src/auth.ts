@@ -15,11 +15,11 @@ declare module "next-auth" {
   }
 }
 
-declare module "next-auth/jwt" {
-  interface JWT {
-    accessToken?: string
-  }
-}
+// declare module "next-auth/jwt" {
+//   interface JWT {
+//     accessToken?: string
+//   }
+// }
 
 export const { handlers, signIn, signOut, auth } = NextAuth({
   providers: [
