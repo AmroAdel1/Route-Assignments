@@ -1,8 +1,6 @@
 import NextAuth, { CredentialsSignin } from "next-auth"
 import Credentials from "next-auth/providers/credentials"
 import { AllAuthResponse } from "./types/auth/auth.types"
-import { JWT } from "next-auth/jwt"
-
 class InvalidLoginError extends CredentialsSignin {
   code = "Invalid email and password"
   status = "fail"
@@ -12,7 +10,9 @@ declare module "next-auth" {
   interface User {
     accessToken?: string
   }
-  interface Session {}
+  interface Session {
+    accessToken?: string
+  }
 }
 
 declare module "next-auth/jwt" {
@@ -73,7 +73,10 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
       }
       return token
     },
-    async session({ session }) {
+    async session({ session, token }) {
+      if (token.accessToken) {
+        session.accessToken = token.accessToken as string
+      }
       return session
     },
   },
